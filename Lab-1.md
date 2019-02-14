@@ -72,4 +72,4 @@ The main aim of the lab work is to focus on to make one familiar with multi-page
 <br><br><br>
 ## Related work
 * Github link: https://github.com/a190884810/WEB-MOBILE
-* Youtube
+* Youtube： https://youtu.be/m62iwlYs8A0
