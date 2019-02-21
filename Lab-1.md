@@ -1,4 +1,4 @@
-The lab team has two members:
+The lab team has three members:
 
 * Xie, Tian Cheng  class ID:33
 * Acsenvil, Alex    class ID:1
